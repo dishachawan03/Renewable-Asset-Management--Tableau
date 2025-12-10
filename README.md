@@ -10,24 +10,24 @@ The dashboard provides insights into:
 
 ### **1️⃣ Executive Summary & Production**
 
-Avg. Efficiency Percentage
-Total Energy Produced (kWh)
-Plant Capacity (MW)
-Energy Production Monthly Trend
-Contribution of Solar, Wind & Hydro Sources
+*Avg. Efficiency Percentage
+*Total Energy Produced (kWh)
+*Plant Capacity (MW)
+*Energy Production Monthly Trend
+*Contribution of Solar, Wind & Hydro Sources
 
 ### **2️⃣ Operational Health & Assets**
 
-Geographic map of plant locations
-Operating status breakdown
-Plant capacity comparison
-Plant-wise performance benchmarking
+*Geographic map of plant locations
+*Operating status breakdown
+*Plant capacity comparison
+*Plant-wise performance benchmarking
 
 ### **3️⃣ Financial & Sustainability Impact**
 
-CO2 Savings by Source
-Revenue by Region
-CO2 Savings Trend over time
+*CO2 Savings by Source
+*Revenue by Region
+*CO2 Savings Trend over time
 
 It consists of **multiple dashboards** and a **story layout** for a complete view of asset performance.
 
